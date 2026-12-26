@@ -1,9 +1,10 @@
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous" />
-    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="css/styles.css" />
     <title>Weather App</title>
   </head>
   <body>
@@ -12,12 +13,13 @@
 
       <form class="change-location my-4 text-center text-muted">
         <label for="city">Enter a location for weather information</label>
-        <input type="text" name="city" class="form-control p-4" />
+        <input type="text" name="city" id="city" class="form-control p-4" />
       </form>
+      <p class="message text-center text-danger" role="alert"></p>
 
       <!-- this will show the image  -->
       <div class="card shadow-lg rounded d-none">
-        <img src="https://via.placeholder.com/400x300" class="time card-img-top" />
+        <img src="img/day.svg" class="time card-img-top" />
         <div class="icon bg-light mx-auto text-center">
           <img src="" alt="" />
         </div>
@@ -30,6 +32,9 @@
           </div>
         </div>
       </div>
+      <p class="text-muted text-center mt-4">
+        Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a>
+      </p>
     </div>
     <script src="scripts/forecast.js"></script>
     <script src="scripts/apps.js"></script>
